@@ -82,7 +82,7 @@ wrap = 78
 # gone unused, never to pair it with ``unused-ignore`` -- see
 # DEVELOPMENT.md "Analysis-dep pinning and stub suppressions".
 mypy-extra-deps = [
-    "pytest-homeassistant==2026.11.2",
+    "pytest-homeassistant==2026.11.3",
     "zwave-js-server-python==0.74.0",
     "types-PyYAML",
 ]

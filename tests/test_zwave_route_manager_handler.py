@@ -8,7 +8,7 @@
 #     "pytest-cov",
 #     "probatio",
 #     "PyYAML",
-#     "pytest-homeassistant==2026.11.2",
+#     "pytest-homeassistant==2026.11.3",
 #     "types-PyYAML",
 # ]
 # ///
