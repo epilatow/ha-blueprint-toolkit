@@ -4,9 +4,9 @@
 # dependencies = [
 #     "pytest",
 #     "pytest-cov",
-#     "pytest-homeassistant==2026.11.3",
+#     "pytest-homeassistant==2026.12.0",
 #     "types-PyYAML",
-#     "zwave-js-server-python==0.74.0",
+#     "zwave-js-server-python==0.75.0",
 # ]
 # ///
 # This is AI generated code

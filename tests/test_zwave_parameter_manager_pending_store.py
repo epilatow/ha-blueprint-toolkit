@@ -5,7 +5,7 @@
 #     "pytest",
 #     "pytest-cov",
 #     "pyyaml",
-#     "pytest-homeassistant==2026.11.3",
+#     "pytest-homeassistant==2026.12.0",
 #     "types-PyYAML",
 # ]
 # ///

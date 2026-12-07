@@ -6,7 +6,7 @@
 #   "pytest-cov",
 #   "PyYAML>=6",
 #   "Jinja2>=3",
-#     "pytest-homeassistant==2026.11.3",
+#     "pytest-homeassistant==2026.12.0",
 #     "types-PyYAML",
 # ]
 # ///
