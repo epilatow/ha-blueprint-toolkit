@@ -4,7 +4,7 @@
 # dependencies = [
 #     "pytest",
 #     "pytest-cov",
-#     "pytest-homeassistant==2026.12.0",
+#     "pytest-homeassistant==2026.12.2",
 #     "aiohasupervisor==0.11.0",
 #     "types-PyYAML",
 # ]

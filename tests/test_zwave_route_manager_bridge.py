@@ -5,7 +5,7 @@
 #     "pytest",
 #     "pytest-cov",
 #     "python-socketio",
-#     "pytest-homeassistant==2026.12.0",
+#     "pytest-homeassistant==2026.12.2",
 #     "types-PyYAML",
 # ]
 # ///
