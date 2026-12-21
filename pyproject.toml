@@ -30,7 +30,7 @@ dependencies = [
 shipped-python-version = "3.14"
 
 [tool.uv.sources]
-epilatow-repo-shared = { git = "https://github.com/epilatow/repo-shared", rev = "27edf21382042f3fa7a5b122864f4d4270499644" }
+epilatow-repo-shared = { git = "https://github.com/epilatow/repo-shared", rev = "598ad79551bde3046bbee88101fccd7374d4356b" }
 
 [tool.repo-shared.markdown]
 # Repo's pre-existing markdown was wrapped at 78 (markdownlint.json
