@@ -4,7 +4,7 @@
 # dependencies = [
 #     "pytest",
 #     "pytest-cov",
-#     "pytest-homeassistant==2026.12.2",
+#     "pytest-homeassistant==2026.12.4",
 #     "types-PyYAML",
 # ]
 # ///

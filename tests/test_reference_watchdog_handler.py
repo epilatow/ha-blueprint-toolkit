@@ -8,7 +8,7 @@
 #     "probatio",
 #     "PyYAML",
 #     "Jinja2>=3",
-#     "pytest-homeassistant==2026.12.2",
+#     "pytest-homeassistant==2026.12.4",
 #     "types-PyYAML",
 # ]
 # ///
